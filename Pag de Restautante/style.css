@@ -1,0 +1,225 @@
+ :root {
+     /*se van a colocar las variables para los colores principar como el secundario */
+     --main-c: #ffc300;
+     --black-c: #000;
+ }
+
+ /**Estilos Generales**/
+
+ html {
+     font-family: 'Josefin Sans', sans-serif;
+ }
+
+ body {
+     margin: 0;
+     padding: 0;
+ }
+
+ a {
+     text-decoration: none;
+ }
+
+ a:visited {
+     color: inherit
+ }
+
+ li {
+     /**elementos de la lista**/
+     list-style: none;
+ }
+
+ p {
+     /**los parrafos**/
+     font-size: 1.1rem;
+ }
+
+ /**el inicio de header **/
+ h1 {
+     /**los titulos de la pag**/
+     font-size: 2.4ram;
+ }
+
+ h2 {
+     /**los titulos de la pag**/
+     font-size: 2ram;
+ }
+
+ h3 {
+     /**los titulos de la pag**/
+     font-size: 1.8ram;
+ }
+
+ h4 {
+     /**los titulos de la pag**/
+     font-size: 1.6ram;
+ }
+
+ h5 {
+     /**los titulos de la pag**/
+     font-size: 1.4ram;
+ }
+
+ h6 {
+     /**los titulos de la pag**/
+     font-size: 1.2ram;
+ }
+
+ /**Encabezado de la Pag **/
+ header.main-header {
+     position: relative;
+     top: 0;
+     width: 100%;
+     z-index: 9999;
+ }
+
+ .header-wrap {
+     display: flex;
+     justify-content: space-between;
+     /**es para separar la parte del logo del menu **/
+     padding: 1ram;
+     background-color: transparent;
+     z-index: 999;
+ }
+
+ .wrap-logo-header {
+     display: flex;
+     align-items: center;
+     flex-basis: 15%;
+ }
+
+ .logo-header {
+     font-weight: bold;
+     font-size: 1.2rem;
+     color: #fff;
+ }
+
+ /** MEnu**/
+ .nav-header {
+     display: flex;
+     align-items: center;
+     width: 100%;
+ }
+
+ .nav-wrap-hearder {
+     display: flex;
+     flex-basis: 50%;
+ }
+
+ ul.main-menu {
+     display: flex;
+     width: 100%;
+     z-index: 99;
+     margin: 0;
+     padding: 0;
+     justify-content: space-between;
+     align-items: center;
+     font-size: 1.1rem;
+ }
+
+ ul.main-menu #nav-main-contact {
+     /**Es el Boton de Contacto **/
+     display: flex;
+     align-items: center;
+     padding: .5rem 1rem;
+     background-color: var(--main-c);
+     color: #fff;
+ }
+
+ li.menu-item {
+     margin: .75rem;
+     display: flex;
+ }
+
+ li.menu-item a {
+     padding: .5rem 1ram;
+     /**color: #fff;**/
+ }
+
+ li.menu-item a:hover {
+     color: var(--main-c);
+ }
+
+ i.toggle-menu img {
+     width: 27px;
+     z-index: 99;
+ }
+
+ i.toggle-menu {
+     display: none;
+     background-color: #fff;
+     border: none;
+     z-index: 9999;
+ }
+
+ input#check {
+     display: none;
+ }
+
+ @media (min-width:880px){/**es para que tenga formato en el celular**/
+    .header-wrap{
+        padding: .5rem 5rem;
+    }
+ }
+
+ @media (max-width:768px){
+    header.main-header{
+        margin-bottom:4rem;
+    }
+    .header-wrap{
+        position: fixed;
+        width: 100%;
+        background-color: #fff;
+        padding: 0;
+        top: 0;
+        z-index: 9999;
+        height: 60px;
+    }
+    .wrap-logo-header{
+        position: fixed;
+        z-index: 999;
+        top: 3%;
+        left: 3%;
+    }
+    .logo-header, li.menu-item a{
+        color: #222;
+    }
+    i.toggle-menu{
+        display: flex;
+    }
+    ul.main-menu,#nav-main-contact{
+        display: none;
+        left: 0;
+        margin: 0;
+        padding: 0;
+    }
+    ul.main-menu{
+        position: fixed;
+        background-color: #fff;        
+    }
+    label.checkbtn{
+        position: fixed;
+        right: 3%;
+        top:3%;
+        z-index: 9999;
+        cursor: pointer; 
+    }
+    #check:checked ~ ul{
+        display: flex;
+        z-index: 9; /**z-index sirve para colocar textos ó objetos por encima o debajo**/
+        flex-flow: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        top: 0;
+        font-size: 2rem;
+    }
+ }
+
+ /*Hero Section Homepage*/
+
+ .wrap-header-hero{
+    background:linear-gradient(to bottom,rgb(0 0 0 / 075),rgb(0 0 0/.5)), url(img/hero-front-page-bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+ }
